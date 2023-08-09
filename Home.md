@@ -1,41 +1,43 @@
-JoomlaAPI Plugin pour ChatGPT
-Ce plugin permet d'intégrer l'API de Joomla avec ChatGPT, facilitant ainsi la création, la mise à jour et la récupération d'articles directement à partir de l'interface ChatGPT.
 
-Prérequis
-Python 3.7+
-Bibliothèque requests pour Python
-Un site Joomla avec l'API Web activée
-Une clé API de Joomla valide
-Installation
-Clonez ce dépôt sur votre machine locale.
+# JoomlaAPI-ChatGTP Plugin Documentation
 
-bash
-Copy code
-git clone https://github.com/graphor99/JoomlaAPI-ChatGTP-Plugin.git
-Installez les dépendances nécessaires.
+Bienvenue dans la documentation du plugin JoomlaAPI-ChatGTP.
 
-Copy code
-pip install -r requirements.txt
-Utilisation
-Initialisez la classe JoomlaAPI avec votre clé API, l'URL de base de votre site Joomla et le chemin de base de l'API (si différent de la valeur par défaut).
+## Sommaire
 
-python
-Copy code
+- [Introduction](#introduction)
+- [Installation](#installation)
+- [Utilisation](#utilisation)
+- [Fonctions disponibles](#fonctions-disponibles)
+- [Support et contribution](#support-et-contribution)
+
+## Introduction
+
+Ce plugin permet d'interagir avec le CMS Joomla! via l'API Joomla. Il a été conçu pour être utilisé avec le modèle de langage ChatGTP d'OpenAI.
+
+## Installation
+
+1. Clonez le dépôt GitHub : `git clone https://github.com/graphor99/JoomlaAPI-ChatGTP-Plugin.git`
+2. Naviguez vers le répertoire du projet : `cd JoomlaAPI-ChatGTP-Plugin`
+3. Installez les dépendances nécessaires : `pip install -r requirements.txt`
+
+## Utilisation
+
+Pour utiliser ce plugin, importez la classe `JoomlaAPI` et initialisez-la avec votre clé API, l'URL de base et le chemin de base (facultatif) :
+
+```python
 from JoomlaAPI import JoomlaAPI
 
-joomla = JoomlaAPI(auth_apikey="VOTRE_CLÉ_API", base_url="http://example.com/joomla")
-Utilisez les méthodes disponibles pour interagir avec l'API de Joomla. Par exemple, pour créer un article :
+joomla = JoomlaAPI(auth_apikey="YOUR_API_KEY", base_url="YOUR_BASE_URL")
+```
 
-python
-Copy code
-response_article = joomla.create_article(
-    title="Titre de l'article",
-    content="Contenu de l'article",
-    category_id=5
-)
-Méthodes disponibles
-create_article(title, content, category_id=2, alias=None): Crée un nouvel article dans Joomla.
-get_article(article_id): Récupère un article existant par son ID.
-(Ajoutez des descriptions pour les autres méthodes que vous avez implémentées.)
-Contribuer
-Les contributions sont les bienvenues ! N'hésitez pas à ouvrir des issues pour signaler des bugs ou suggérer des améliorations. Vous pouvez également ouvrir des pull requests pour proposer des modifications.
+## Fonctions disponibles
+
+- `create_article(title, content, category_id, alias)`: Crée un nouvel article.
+- `create_category(title, alias, parent_id)`: Crée une nouvelle catégorie.
+- `get_category(category_id)`: Récupère les détails d'une catégorie spécifique.
+- ... [Listez toutes les autres fonctions disponibles]
+
+## Support et contribution
+
+Si vous rencontrez des problèmes ou si vous souhaitez contribuer au projet, veuillez ouvrir un problème ou une pull request sur GitHub.

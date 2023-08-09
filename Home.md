@@ -1,3 +1,14 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation JoomlaAPI Plugin pour ChatGPT</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Si vous avez un fichier CSS pour le style -->
+</head>
+
+<body>
 
     <header>
         <h1>JoomlaAPI Plugin pour ChatGPT</h1>
@@ -52,3 +63,7 @@ joomla = JoomlaAPI(auth_apikey="VOTRE_CLÉ_API", base_url="http://example.com/jo
     <footer>
         <p>&copy; 2023 JoomlaAPI Plugin pour ChatGPT. Tous droits réservés.</p>
     </footer>
+
+</body>
+
+</html>

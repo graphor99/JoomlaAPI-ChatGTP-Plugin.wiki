@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+`<!DOCTYPE html>
 <html lang="fr">
 
 <head>
@@ -67,3 +67,4 @@ joomla = JoomlaAPI(auth_apikey="VOTRE_CLÉ_API", base_url="http://example.com/jo
 </body>
 
 </html>
+`

@@ -8,5 +8,11 @@ Ce plugin permet d'intégrer l'API de Joomla avec ChatGPT, facilitant ainsi la c
 * Une clé API de Joomla valide
 
 **Installation**
+
 Clonez ce dépôt sur votre machine locale.
 `git clone https://github.com/graphor99/JoomlaAPI-ChatGTP-Plugin.git`
+
+Installez les dépendances nécessaires.
+pip install -r requirements.txt
+
+
